@@ -1,4 +1,4 @@
-# Exit Liquidity, Rent Due
+# Rent Due Friday
 
 [![make.fun](https://make.fun/badge/u-bryanphan-one-sentence-crypto-trader-cope-of-the-cda71745.svg)](https://make.fun/bounty/u-bryanphan-one-sentence-crypto-trader-cope-of-the-cda71745)
 [![entry](https://make.fun/badge/u-bryanphan-one-sentence-crypto-trader-cope-of-the-cda71745/GeMseN-Test/trader-cope-sniper-20261225.svg)](https://make.fun/bounty/u-bryanphan-one-sentence-crypto-trader-cope-of-the-cda71745)
